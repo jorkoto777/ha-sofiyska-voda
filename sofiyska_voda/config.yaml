@@ -1,0 +1,28 @@
+name: "Sofiyska Voda"
+version: "0.1.10"
+slug: "sofiyska_voda"
+description: "Sofiyska Voda integration for Home Assistant"
+url: "https://github.com/jorkoto777/ha-sofiyska-voda"
+arch:
+  - aarch64
+startup: application
+boot: auto
+init: false
+homeassistant_api: true
+
+services:
+  - mqtt:need
+
+options:
+  email: ""
+  password: ""
+  customer_account: ""
+  meter_serial: ""
+  update_interval: 3600
+
+schema:
+  email: email
+  password: password
+  customer_account: str
+  meter_serial: str
+  update_interval: int(300,86400)
